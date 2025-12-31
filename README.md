@@ -1,0 +1,2 @@
+# END-TO-END-SALES-ORDER-CREDIT-APPROVAL-PROCESS-WORKFLOW-USING-LUCIDCHART.
+Business Analyst–led BPMN swimlane workflow mapping the end-to-end customer purchase and credit-approval lifecycle. Defined cross-functional roles, decision points and risk controls, reduced approval delays, improved transparency and coordination and established a scalable foundation for process optimization, automation and customer experience.
